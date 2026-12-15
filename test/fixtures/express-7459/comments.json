@@ -1,0 +1,300 @@
+[
+  {
+    "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3952098862",
+    "pull_request_review_id": 5134714694,
+    "id": 3952098862,
+    "node_id": "PRRC_kwDOAAOeZ87rkD4u",
+    "diff_hunk": "",
+    "path": ".DS_Store",
+    "commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "original_commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "user": {
+      "login": "krzysdz",
+      "id": 12915102,
+      "node_id": "MDQ6VXNlcjEyOTE1MTAy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12915102?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/krzysdz",
+      "html_url": "https://github.com/krzysdz",
+      "followers_url": "https://api.github.com/users/krzysdz/followers",
+      "following_url": "https://api.github.com/users/krzysdz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/krzysdz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/krzysdz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/krzysdz/subscriptions",
+      "organizations_url": "https://api.github.com/users/krzysdz/orgs",
+      "repos_url": "https://api.github.com/users/krzysdz/repos",
+      "events_url": "https://api.github.com/users/krzysdz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/krzysdz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Please remove this file",
+    "created_at": "2026-09-07T18:59:38Z",
+    "updated_at": "2026-09-07T19:28:19Z",
+    "html_url": "https://github.com/expressjs/express/pull/7459#discussion_r3952098862",
+    "pull_request_url": "https://api.github.com/repos/expressjs/express/pulls/7459",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/comments/3952098862"
+      },
+      "html": {
+        "href": "https://github.com/expressjs/express/pull/7459#discussion_r3952098862"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/7459"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3952098862/reactions",
+      "total_count": 1,
+      "+1": 1,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": 1,
+    "original_line": 1,
+    "side": "RIGHT",
+    "author_association": "CONTRIBUTOR",
+    "original_position": 1,
+    "position": 1,
+    "subject_type": "file",
+    "is_copilot_code_review": false,
+    "copilot_code_review_severity": null,
+    "copilot_code_review_sources": [
+
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3952110404",
+    "pull_request_review_id": 5134714694,
+    "id": 3952110404,
+    "node_id": "PRRC_kwDOAAOeZ87rkGtE",
+    "diff_hunk": "@@ -165,7 +165,7 @@ res.send = function send(body) {\n   // Because Content-Length and Transfer-Encoding can't be present in the response headers together,\n   // Content-Length should be added only if there is no Transfer-Encoding header",
+    "path": "lib/response.js",
+    "commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "original_commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "user": {
+      "login": "krzysdz",
+      "id": 12915102,
+      "node_id": "MDQ6VXNlcjEyOTE1MTAy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12915102?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/krzysdz",
+      "html_url": "https://github.com/krzysdz",
+      "followers_url": "https://api.github.com/users/krzysdz/followers",
+      "following_url": "https://api.github.com/users/krzysdz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/krzysdz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/krzysdz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/krzysdz/subscriptions",
+      "organizations_url": "https://api.github.com/users/krzysdz/orgs",
+      "repos_url": "https://api.github.com/users/krzysdz/repos",
+      "events_url": "https://api.github.com/users/krzysdz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/krzysdz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "This comment should be moved below (above the new `if`), since it no longer applies to this section of code.",
+    "created_at": "2026-09-07T19:02:30Z",
+    "updated_at": "2026-09-07T19:28:19Z",
+    "html_url": "https://github.com/expressjs/express/pull/7459#discussion_r3952110404",
+    "pull_request_url": "https://api.github.com/repos/expressjs/express/pulls/7459",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/comments/3952110404"
+      },
+      "html": {
+        "href": "https://github.com/expressjs/express/pull/7459#discussion_r3952110404"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/7459"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3952110404/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": 165,
+    "start_side": "RIGHT",
+    "line": null,
+    "original_line": 166,
+    "side": "RIGHT",
+    "author_association": "CONTRIBUTOR",
+    "original_position": 2,
+    "position": 1,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_severity": null,
+    "copilot_code_review_sources": [
+
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3953741973",
+    "pull_request_review_id": 5136577545,
+    "id": 3953741973,
+    "node_id": "PRRC_kwDOAAOeZ87rqVCV",
+    "diff_hunk": "",
+    "path": ".DS_Store",
+    "commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "original_commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "user": {
+      "login": "cuishuang",
+      "id": 15921519,
+      "node_id": "MDQ6VXNlcjE1OTIxNTE5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15921519?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/cuishuang",
+      "html_url": "https://github.com/cuishuang",
+      "followers_url": "https://api.github.com/users/cuishuang/followers",
+      "following_url": "https://api.github.com/users/cuishuang/following{/other_user}",
+      "gists_url": "https://api.github.com/users/cuishuang/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/cuishuang/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/cuishuang/subscriptions",
+      "organizations_url": "https://api.github.com/users/cuishuang/orgs",
+      "repos_url": "https://api.github.com/users/cuishuang/repos",
+      "events_url": "https://api.github.com/users/cuishuang/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/cuishuang/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Removed",
+    "created_at": "2026-09-08T02:13:13Z",
+    "updated_at": "2026-09-08T02:13:13Z",
+    "html_url": "https://github.com/expressjs/express/pull/7459#discussion_r3953741973",
+    "pull_request_url": "https://api.github.com/repos/expressjs/express/pulls/7459",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/comments/3953741973"
+      },
+      "html": {
+        "href": "https://github.com/expressjs/express/pull/7459#discussion_r3953741973"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/7459"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3953741973/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": 1,
+    "original_line": 1,
+    "side": "RIGHT",
+    "in_reply_to_id": 3952098862,
+    "author_association": "CONTRIBUTOR",
+    "original_position": 1,
+    "position": 1,
+    "subject_type": "file",
+    "is_copilot_code_review": false,
+    "copilot_code_review_severity": null,
+    "copilot_code_review_sources": [
+
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3953743108",
+    "pull_request_review_id": 5136578877,
+    "id": 3953743108,
+    "node_id": "PRRC_kwDOAAOeZ87rqVUE",
+    "diff_hunk": "@@ -165,7 +165,7 @@ res.send = function send(body) {\n   // Because Content-Length and Transfer-Encoding can't be present in the response headers together,\n   // Content-Length should be added only if there is no Transfer-Encoding header",
+    "path": "lib/response.js",
+    "commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "original_commit_id": "d8d266aa9ade44da96b32f85d295804236338820",
+    "user": {
+      "login": "cuishuang",
+      "id": 15921519,
+      "node_id": "MDQ6VXNlcjE1OTIxNTE5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15921519?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/cuishuang",
+      "html_url": "https://github.com/cuishuang",
+      "followers_url": "https://api.github.com/users/cuishuang/followers",
+      "following_url": "https://api.github.com/users/cuishuang/following{/other_user}",
+      "gists_url": "https://api.github.com/users/cuishuang/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/cuishuang/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/cuishuang/subscriptions",
+      "organizations_url": "https://api.github.com/users/cuishuang/orgs",
+      "repos_url": "https://api.github.com/users/cuishuang/repos",
+      "events_url": "https://api.github.com/users/cuishuang/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/cuishuang/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": " Moved the `Content-Length` / `Transfer-Encoding` comment to the conditional header assignment.\r\n",
+    "created_at": "2026-09-08T02:13:32Z",
+    "updated_at": "2026-09-08T02:13:32Z",
+    "html_url": "https://github.com/expressjs/express/pull/7459#discussion_r3953743108",
+    "pull_request_url": "https://api.github.com/repos/expressjs/express/pulls/7459",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/comments/3953743108"
+      },
+      "html": {
+        "href": "https://github.com/expressjs/express/pull/7459#discussion_r3953743108"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/expressjs/express/pulls/7459"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/expressjs/express/pulls/comments/3953743108/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": 165,
+    "start_side": "RIGHT",
+    "line": null,
+    "original_line": 166,
+    "side": "RIGHT",
+    "in_reply_to_id": 3952110404,
+    "author_association": "CONTRIBUTOR",
+    "original_position": 2,
+    "position": 1,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_severity": null,
+    "copilot_code_review_sources": [
+
+    ]
+  }
+]

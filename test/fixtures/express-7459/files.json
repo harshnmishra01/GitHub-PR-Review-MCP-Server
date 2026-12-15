@@ -1,0 +1,26 @@
+[
+  {
+    "sha": "e3c309744fbb339dc737a6e48d2e4d7916ec7c2c",
+    "filename": "lib/response.js",
+    "status": "modified",
+    "additions": 6,
+    "deletions": 4,
+    "changes": 10,
+    "blob_url": "https://github.com/expressjs/express/blob/b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b/lib%2Fresponse.js",
+    "raw_url": "https://github.com/expressjs/express/raw/b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b/lib%2Fresponse.js",
+    "contents_url": "https://api.github.com/repos/expressjs/express/contents/lib%2Fresponse.js?ref=b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b",
+    "patch": "@@ -162,10 +162,8 @@ res.send = function send(body) {\n   var etagFn = app.get('etag fn')\n   var generateETag = !this.get('ETag') && typeof etagFn === 'function'\n \n-  // Because Content-Length and Transfer-Encoding can't be present in the response headers together,\n-  // Content-Length should be added only if there is no Transfer-Encoding header\n   var len;\n-  if (chunk !== undefined && !this.get('Transfer-Encoding')) {\n+  if (chunk !== undefined) {\n     if (Buffer.isBuffer(chunk)) {\n       // get length of Buffer\n       len = chunk.length\n@@ -179,7 +177,11 @@ res.send = function send(body) {\n       len = chunk.length\n     }\n \n-    this.set('Content-Length', len);\n+    // Because Content-Length and Transfer-Encoding can't be present in the response headers together,\n+    // Content-Length should be added only if there is no Transfer-Encoding header\n+    if (!this.get('Transfer-Encoding')) {\n+      this.set('Content-Length', len);\n+    }\n   }\n \n   // populate ETag"
+  },
+  {
+    "sha": "e765c8c60c1fed466d00d3eb8b444a36819b233c",
+    "filename": "test/res.send.js",
+    "status": "modified",
+    "additions": 15,
+    "deletions": 0,
+    "changes": 15,
+    "blob_url": "https://github.com/expressjs/express/blob/b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b/test%2Fres.send.js",
+    "raw_url": "https://github.com/expressjs/express/raw/b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b/test%2Fres.send.js",
+    "contents_url": "https://api.github.com/repos/expressjs/express/contents/test%2Fres.send.js?ref=b9d2d1ff81ad55b4e6a6a09e62072f4159a8fc9b",
+    "patch": "@@ -616,5 +616,20 @@ describe('res', function(){\n           .expect(200, '', done);\n       })\n     });\n+\n+    it('should still generate an ETag', function(done){\n+      var app = express();\n+\n+      app.use(function(_, res){\n+        res.set('Transfer-Encoding', 'chunked').send('hello');\n+      });\n+\n+      request(app)\n+        .get('/')\n+        .expect(utils.shouldNotHaveHeader('Content-Length'))\n+        .expect(utils.shouldHaveHeader('Transfer-Encoding'))\n+        .expect('ETag', 'W/\"5-qvTGHdzF6KLavt4PO0gs2a6pQ00\"')\n+        .expect(200, 'hello', done);\n+    })\n   })\n })"
+  }
+]
